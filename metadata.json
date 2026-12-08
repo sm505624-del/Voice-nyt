@@ -1,0 +1,6 @@
+{
+  "name": "ToonDub Studio",
+  "description": "Dual-character cartoon Hinglish voice generator inspired by animated YouTube storytellers, featuring Main Hero and Sidekick voice synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
