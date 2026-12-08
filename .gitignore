@@ -18,3 +18,6 @@ local.properties
 debug.keystore
 node_modules
 dist
+app/build/
+android/
+.build-outputs/
